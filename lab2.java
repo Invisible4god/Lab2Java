@@ -263,7 +263,7 @@ public class lab2 {
         System.out.println(new Person("Владимир", 189));
         System.out.println();
 
-        // ----- 1.3 Имена (актуальная версия) -----
+        // ----- 1.3 Имена  -----
         System.out.println("--- 1.3 Имена ---");
         System.out.println(new Name(null, "Клеопатра", null));
         System.out.println(new Name("Пушкин", "Александр", "Сергеевич"));
