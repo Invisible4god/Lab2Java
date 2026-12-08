@@ -273,7 +273,7 @@ public class lab2 {
         // System.out.println(new Name("Христофор", "Бонифатьевич"));
         // System.out.println();
 
-        // ----- 3.4 Сотрудники -----
+        // ----- 2.4 Сотрудники -----
         System.out.println("--- 2.4 Сотрудники и отделы ---");
         Department it = new Department("IT");
         Employee petrov = new Employee("Петров", it);
