@@ -38,14 +38,14 @@ public class lab2 {
         }
 
         @Override
-        public String toString() {
-            StringBuilder sb = new StringBuilder();
-            if (surname != null && !surname.isEmpty()) sb.append(surname);
-            if (firstName != null && !firstName.isEmpty()) {
-                if (sb.length() > 0) sb.append(" ");
-                sb.append(firstName);
+        public String toString() {  // Возвращает ФИО в виде строки, пропуская пустые части
+            StringBuilder sb = new StringBuilder(); // Создаём изменяемую строку
+            if (surname != null && !surname.isEmpty()) sb.append(surname);// Если фамилия не null и не пустая — добавляем её
+            if (firstName != null && !firstName.isEmpty()) { // Если имя задано:
+                if (sb.length() > 0) sb.append(" "); //и если в строке уже что-то есть — ставим пробел
+                sb.append(firstName); //добавляем имя
             }
-            if (patronymic != null && !patronymic.isEmpty()) {
+            if (patronymic != null && !patronymic.isEmpty()) { // Если отчество задано:
                 if (sb.length() > 0) sb.append(" ");
                 sb.append(patronymic);
             }
@@ -108,15 +108,15 @@ public class lab2 {
             this.name = name;
         }
 
-        public String getName() {
+        public String getName() { //возвращает название отдела
             return name;
         }
 
-        public Employee getHead() {
+        public Employee getHead() { //возвращает начальника отдела
             return head;
         }
 
-        public void setHead(Employee head) {
+        public void setHead(Employee head) { //назначает начальника отдела
             this.head = head;
         }
     }
@@ -136,7 +136,7 @@ public class lab2 {
 
         @Override
         public String toString() {
-            if (this == department.getHead()) {
+            if (this == department.getHead()) { // Если текущий сотрудник — начальник своего отдела
                 return name + " начальник отдела " + department.getName();
             }
             return name + " работает в отделе " + department.getName()
@@ -201,7 +201,7 @@ public class lab2 {
     //         return department;
     //     }
 
-    //     public List<Employee> getDepartmentEmployees() {
+    //     public List<Employee> getDepartmentEmployees() { //вернуть список коллег по отделу
     //         return department.getEmployees();
     //     }
 
@@ -228,7 +228,7 @@ public class lab2 {
         private int bullets;
 
         public Gun(int bullets) {
-            this.bullets = Math.max(0, bullets);
+            this.bullets = Math.max(0, bullets);  //Сохраняем число, но не меньше 0 (Math.max возвращает большее из двух)
         }
 
         public Gun() {
